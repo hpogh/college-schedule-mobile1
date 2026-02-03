@@ -1,1 +1,1 @@
-# college-schedule-mobile1
+# college-schedule-api1
